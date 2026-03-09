@@ -1,0 +1,14 @@
+# OpenClaw
+logs/
+cache/
+tmp/
+
+# secrets
+.env
+.env.*
+*.key
+*.pem
+
+# system
+.DS_Store
+node_modules/
